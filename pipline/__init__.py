@@ -1,0 +1,1 @@
+"""Email extraction application package"""
